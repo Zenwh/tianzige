@@ -1,0 +1,15 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="192" height="192" rx="24" fill="#3b82f6"/>
+  <rect x="32" y="32" width="128" height="128" rx="8" fill="white"/>
+  <rect x="40" y="40" width="112" height="112" rx="4" fill="#f8fafc" stroke="#374151" stroke-width="2"/>
+  
+  <!-- 田字格十字线 -->
+  <line x1="96" y1="40" x2="96" y2="152" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="40" y1="96" x2="152" y2="96" stroke="#9ca3af" stroke-width="1"/>
+  
+  <!-- 汉字 "字" -->
+  <text x="96" y="120" font-family="serif" font-size="48" font-weight="400" text-anchor="middle" fill="#d1d5db">字</text>
+  
+  <!-- 拼音 -->
+  <text x="96" y="28" font-family="sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#f97316">zì</text>
+</svg>
